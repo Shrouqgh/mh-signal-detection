@@ -1,0 +1,7 @@
+.env
+data/raw/
+data/annotated/
+outputs/model_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
